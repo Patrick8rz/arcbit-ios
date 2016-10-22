@@ -36,7 +36,6 @@ import UIKit
     @IBOutlet var confirmationsLabel:UILabel?
     @IBOutlet var amountButton:UIButton?
     @IBOutlet var confirmedStatusImageView:UIImageView?
-
     
     @IBAction private func amountButtonClicked(sender:UIButton) {
         TLPreferences.setDisplayLocalCurrency(!TLPreferences.isDisplayLocalCurrency())
