@@ -1,12 +1,12 @@
 "" = "";
 
-"%@ is not allowed to access the camera" = "%@ is not allowed to access the camera";
+"%@ is not allowed to access the camera" = "%@不允许访问相机";
 
-"%@ servers not reachable." = "%@ servers not reachable.";
+"%@ servers not reachable." = "%@服务器无法访问。";
 
 "%d/%d parts scanned." = "%d/%d个部分进行扫描。";
 
-"%llu confirmation" = "%llu确认";
+"1 Confirmation" = "1确认";
 
 "%llu confirmations" = "%llu确认书";
 
@@ -22,7 +22,7 @@
 
 "Account 1" = "帐户 1";
 
-"Account Actions" = "帐户操作";
+"Actions" = "操作";
 
 "Account ID: %u" = "帐户ID: %u";
 
@@ -30,7 +30,7 @@
 
 "Account Public Key" = "账户公钥";
 
-"Account name" = "帐户名称";
+"Name" = "名称";
 
 "Account private key cleared from memory" = "从内存中清除账户私钥";
 
@@ -40,15 +40,15 @@
 
 "Accounts" = "账户列表";
 
-"Achievement List" = "成就名单";
+"Achievement List" = "Achievement List";
 
-"Achievements" = "成就";
+"Achievements" = "Achievements";
 
 "Active Change Addresses" = "活动的找零地址";
 
 "Active Main Addresses" = "活动的主地址";
 
-"Add Contacts Entry" = "增加联系人";
+"Add Contacts Entry" = "Add Contacts Entry";
 
 "Address" = "地址";
 
@@ -58,11 +58,11 @@
 
 "Addresses" = "地址列表";
 
-"Advanced Achievement List" = "高级成就清单";
+"Advanced Achievement List" = "Advanced Achievement List";
 
-"Advanced FAQ" = "高级常见问题";
+"Advanced FAQ" = "Advanced FAQ";
 
-"Advanced how To:" = "高级如何:";
+"Advanced how To:" = "Advanced how To:";
 
 "After a transaction is broadcast to the Bitcoin network, it may be included in a block that is published to the network. When that happens it is said that the transaction has been mined at a depth of 1 block. With each subsequent block that is found, the number of blocks deep is increased by one. To be secure against double spending, a transaction should not be considered as confirmed until it is a certain number of blocks deep.\nA good rule of thumb is that 1 confirmations is good for small value amounts of bitcoins, and a user should wait for more confirmations for larger value amounts.\nArcBit will display the confirmation number up until the 6th confirmation." = "After a transaction is broadcast to the Bitcoin network, it may be included in a block that is published to the network. When that happens it is said that the transaction has been mined at a depth of 1 block. With each subsequent block that is found, the number of blocks deep is increased by one. To be secure against double spending, a transaction should not be considered as confirmed until it is a certain number of blocks deep.\nA good rule of thumb is that 1 confirmations is good for small value amounts of bitcoins, and a user should wait for more confirmations for larger value amounts.\nArcBit will display the confirmation number up until the 6th confirmation.";
 
@@ -134,7 +134,7 @@
 
 "Cannot archive your one and only account" = "不能存档的唯一帐户";
 
-"Cannot create transactions with outputs less then %@ bitcoins." = "无法创建输出小于%@比特币";
+"Cannot create transactions with outputs less then %@" = "无法创建输出小于%@的事务";
 
 "Cannot decrypt iCloud backup wallet." = "无法解密iCloud备份钱包。";
 
@@ -144,7 +144,7 @@
 
 "Change Automatic Transaction Fee" = "更改自动交易费用";
 
-"Change Blockexplorer Type" = "更改阻止浏览器类型";
+"Change Blockexplorer Type" = "Change Blockexplorer Type";
 
 "Check out the ArcBit Android Wallet" = "检查ArcBit Android的钱包";
 
@@ -153,8 +153,6 @@
 "Check out the ArcBit Web Wallet" = "检查ArcBit网络钱包";
 
 "Check out the ArcBit Web Wallet!" = "检查ArcBit网络钱包!";
-
-"Check out the new ArcBit Android Wallet!" = "检查ArcBit Android的钱包!";
 
 "Checking Transaction" = "检查事务";
 
@@ -233,8 +231,6 @@
 "Close" = "关";
 
 "Cold Wallet" = "冷钱包";
-
-"Cold Wallet Account" = "钱包帐户";
 
 "Cold Wallet Accounts" = "冷钱包账户列表";
 
@@ -823,6 +819,7 @@
 
 "iCloud backup will be lost. Are you sure you want to backup your local wallet to iCloud?" = "iCloud备份将丢失。您确定要将当地的钱包备份到iCloud吗？";
 
+"Today" = "今天";
 "Confirm Payment" = "确认付款";
 "Fee:" = "费用:";
 "Total:" = "总:";
@@ -831,7 +828,6 @@
 "Passphrase" = "密码";
 "Restore Wallet" = "恢复钱包";
 "Wallet backup passphrase" = "钱包备份密码";
-
 "From:" = "从：";
 "Amount:" = "量：";
 "To:" = "至：";
