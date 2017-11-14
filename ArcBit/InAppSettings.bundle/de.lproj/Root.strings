@@ -1,57 +1,223 @@
-//
-//  Root.strings
-//  http://www.inappsettingskit.com
-//
-//  Copyright (c) 2009-2010:
-//  Luc Vandal, Edovia Inc., http://www.edovia.com
-//  Ortwin Gentz, FutureTap GmbH, http://www.futuretap.com
-//  All rights reserved.
-// 
-//  It is appreciated but not required that you give credit to Luc Vandal and Ortwin Gentz, 
-//  as the original authors of this code. You can give credit in a blog post, a tweet or on 
-//  a info page of your app. Also, the original authors appreciate letting them know if you use this code.
-//
-//  This code is licensed under the BSD license that is available at: http://www.opensource.org/licenses/bsd-license.php
-//
+"DEFAULT_CURRENCY"      = "Währung";
+"DEFAULT_CURRENCY_1"             = "$ - AUD";
+"DEFAULT_CURRENCY_2"             = "R$ - BRL";
+"DEFAULT_CURRENCY_3"             = "$ - CAD";
+"DEFAULT_CURRENCY_4"             = "CHF - CHF";
+"DEFAULT_CURRENCY_5"             = "$ - CLP";
+"DEFAULT_CURRENCY_6"             = "¥ - CNY";
+"DEFAULT_CURRENCY_7"             = "kr - DKK";
+"DEFAULT_CURRENCY_8"             = "€ - EUR";
+"DEFAULT_CURRENCY_9"             = "£ - GBP";
+"DEFAULT_CURRENCY_10"             = "$ - HKD";
+"DEFAULT_CURRENCY_11"             = "kr - ISK";
+"DEFAULT_CURRENCY_12"             = "¥ - JPY";
+"DEFAULT_CURRENCY_13"             = "₩ - KRW";
+"DEFAULT_CURRENCY_14"             = "$ - NZD";
+"DEFAULT_CURRENCY_15"             = "zł - PLN";
+"DEFAULT_CURRENCY_16"             = "RUB - RUB";
+"DEFAULT_CURRENCY_17"             = "kr - SEK";
+"DEFAULT_CURRENCY_18"             = "$ - SGD";
+"DEFAULT_CURRENCY_19"             = "฿ - THB";
+"DEFAULT_CURRENCY_20"             = "$ - TWD";
+"DEFAULT_CURRENCY_21"             = "$ - USD";
+"DEFAULT_CURRENCY_22"             = "UAE Dirham - AED";
+"DEFAULT_CURRENCY_23"             = "Afghan Afghani - AFN";
+"DEFAULT_CURRENCY_24"             = "Albanian Lek - ALL";
+"DEFAULT_CURRENCY_25"             = "Armenian Dram - AMD";
+"DEFAULT_CURRENCY_26"             = "Netherlands Antillean Guilder - ANG";
+"DEFAULT_CURRENCY_27"             = "Angolan Kwanza - AOA";
+"DEFAULT_CURRENCY_28"             = "Argentine Peso - ARS";
+"DEFAULT_CURRENCY_29"             = "Aruban Florin - AWG";
+"DEFAULT_CURRENCY_30"             = "Azerbaijani Manat - AZN";
+"DEFAULT_CURRENCY_31"             = "Bosnia-Herzegovina Convertible Mark - BAM";
+"DEFAULT_CURRENCY_32"             = "Barbadian Dollar - BBD";
+"DEFAULT_CURRENCY_33"             = "Bangladeshi Taka - BDT";
+"DEFAULT_CURRENCY_34"             = "Bulgarian Lev - BGN";
+"DEFAULT_CURRENCY_35"             = "Bahraini Dinar - BHD";
+"DEFAULT_CURRENCY_36"             = "Burundian Franc - BIF";
+"DEFAULT_CURRENCY_37"             = "Bermudan Dollar - BMD";
+"DEFAULT_CURRENCY_38"             = "Brunei Dollar - BND";
+"DEFAULT_CURRENCY_39"             = "Bolivian Boliviano - BOB";
+"DEFAULT_CURRENCY_40"             = "Bahamian Dollar - BSD";
+"DEFAULT_CURRENCY_41"             = "Bhutanese Ngultrum - BTN";
+"DEFAULT_CURRENCY_42"             = "Botswanan Pula - BWP";
+"DEFAULT_CURRENCY_43"             = "Belarusian Ruble - BYR";
+"DEFAULT_CURRENCY_44"             = "Belize Dollar - BZD";
+"DEFAULT_CURRENCY_45"             = "Congolese Franc - CDF";
+"DEFAULT_CURRENCY_46"             = "Chilean Unit of Account (UF) - CLF";
+"DEFAULT_CURRENCY_47"             = "Colombian Peso - COP";
+"DEFAULT_CURRENCY_48"             = "Costa Rican Colón - CRC";
+"DEFAULT_CURRENCY_49"             = "Cape Verdean Escudo - CVE";
+"DEFAULT_CURRENCY_50"             = "Czech Koruna - CZK";
+"DEFAULT_CURRENCY_51"             = "Djiboutian Franc - DJF";
+"DEFAULT_CURRENCY_52"             = "Dominican Peso - DOP";
+"DEFAULT_CURRENCY_53"             = "Algerian Dinar - DZD";
+"DEFAULT_CURRENCY_54"             = "Estonian Kroon - EEK";
+"DEFAULT_CURRENCY_55"             = "Egyptian Pound - EGP";
+"DEFAULT_CURRENCY_56"             = "Ethiopian Birr - ETB";
+"DEFAULT_CURRENCY_57"             = "Fijian Dollar - FJD";
+"DEFAULT_CURRENCY_58"             = "Falkland Islands Pound - FKP";
+"DEFAULT_CURRENCY_59"             = "Georgian Lari - GEL";
+"DEFAULT_CURRENCY_60"             = "Ghanaian Cedi - GHS";
+"DEFAULT_CURRENCY_61"             = "Gibraltar Pound - GIP";
+"DEFAULT_CURRENCY_62"             = "Gambian Dalasi - GMD";
+"DEFAULT_CURRENCY_63"             = "Guinean Franc - GNF";
+"DEFAULT_CURRENCY_64"             = "Guatemalan Quetzal - GTQ";
+"DEFAULT_CURRENCY_65"             = "Guyanaese Dollar - GYD";
+"DEFAULT_CURRENCY_66"             = "Honduran Lempira - HNL";
+"DEFAULT_CURRENCY_67"             = "Croatian Kuna - HRK";
+"DEFAULT_CURRENCY_68"             = "Haitian Gourde - HTG";
+"DEFAULT_CURRENCY_69"             = "Hungarian Forint - HUF";
+"DEFAULT_CURRENCY_70"             = "Indonesian Rupiah - IDR";
+"DEFAULT_CURRENCY_71"             = "Israeli Shekel - ILS";
+"DEFAULT_CURRENCY_72"             = "Indian Rupee - INR";
+"DEFAULT_CURRENCY_73"             = "Iraqi Dinar - IQD";
+"DEFAULT_CURRENCY_74"             = "Jersey Pound - JEP";
+"DEFAULT_CURRENCY_75"             = "Jamaican Dollar - JMD";
+"DEFAULT_CURRENCY_76"             = "Jordanian Dinar - JOD";
+"DEFAULT_CURRENCY_77"             = "Kenyan Shilling - KES";
+"DEFAULT_CURRENCY_78"             = "Kyrgystani Som - KGS";
+"DEFAULT_CURRENCY_79"             = "Cambodian Riel - KHR";
+"DEFAULT_CURRENCY_80"             = "Comorian Franc - KMF";
+"DEFAULT_CURRENCY_81"             = "Kuwaiti Dinar - KWD";
+"DEFAULT_CURRENCY_82"             = "Cayman Islands Dollar - KYD";
+"DEFAULT_CURRENCY_83"             = "Kazakhstani Tenge - KZT";
+"DEFAULT_CURRENCY_84"             = "Laotian Kip - LAK";
+"DEFAULT_CURRENCY_85"             = "Lebanese Pound - LBP";
+"DEFAULT_CURRENCY_86"             = "Sri Lankan Rupee - LKR";
+"DEFAULT_CURRENCY_87"             = "Liberian Dollar - LRD";
+"DEFAULT_CURRENCY_88"             = "Lesotho Loti - LSL";
+"DEFAULT_CURRENCY_89"             = "Lithuanian Litas - LTL";
+"DEFAULT_CURRENCY_90"             = "Latvian Lats - LVL";
+"DEFAULT_CURRENCY_91"             = "Libyan Dinar - LYD";
+"DEFAULT_CURRENCY_92"             = "Moroccan Dirham - MAD";
+"DEFAULT_CURRENCY_93"             = "Moldovan Leu - MDL";
+"DEFAULT_CURRENCY_94"             = "Malagasy Ariary - MGA";
+"DEFAULT_CURRENCY_95"             = "Macedonian Denar - MKD";
+"DEFAULT_CURRENCY_96"             = "Myanma Kyat - MMK";
+"DEFAULT_CURRENCY_97"             = "Mongolian Tugrik - MNT";
+"DEFAULT_CURRENCY_98"             = "Macanese Pataca - MOP";
+"DEFAULT_CURRENCY_99"             = "Mauritanian Ouguiya - MRO";
+"DEFAULT_CURRENCY_100"             = "Mauritian Rupee - MUR";
+"DEFAULT_CURRENCY_101"             = "Maldivian Rufiyaa - MVR";
+"DEFAULT_CURRENCY_102"             = "Malawian Kwacha - MWK";
+"DEFAULT_CURRENCY_103"             = "Mexican Peso - MXN";
+"DEFAULT_CURRENCY_104"             = "Malaysian Ringgit - MYR";
+"DEFAULT_CURRENCY_105"             = "Mozambican Metical - MZN";
+"DEFAULT_CURRENCY_106"             = "Namibian Dollar - NAD";
+"DEFAULT_CURRENCY_107"             = "Nigerian Naira - NGN";
+"DEFAULT_CURRENCY_108"             = "Nicaraguan Córdoba - NIO";
+"DEFAULT_CURRENCY_109"             = "Norwegian Krone - NOK";
+"DEFAULT_CURRENCY_110"             = "Nepalese Rupee - NPR";
+"DEFAULT_CURRENCY_111"             = "Omani Rial - OMR";
+"DEFAULT_CURRENCY_112"             = "Panamanian Balboa - PAB";
+"DEFAULT_CURRENCY_113"             = "Peruvian Nuevo Sol - PEN";
+"DEFAULT_CURRENCY_114"             = "Papua New Guinean Kina - PGK";
+"DEFAULT_CURRENCY_115"             = "Philippine Peso - PHP";
+"DEFAULT_CURRENCY_116"             = "Pakistani Rupee - PKR";
+"DEFAULT_CURRENCY_117"             = "Paraguayan Guarani - PYG";
+"DEFAULT_CURRENCY_118"             = "Qatari Rial - QAR";
+"DEFAULT_CURRENCY_119"             = "Romanian Leu - RON";
+"DEFAULT_CURRENCY_120"             = "Serbian Dinar - RSD";
+"DEFAULT_CURRENCY_121"             = "Rwandan Franc - RWF";
+"DEFAULT_CURRENCY_122"             = "Saudi Riyal - SAR";
+"DEFAULT_CURRENCY_123"             = "Solomon Islands Dollar - SBD";
+"DEFAULT_CURRENCY_124"             = "Seychellois Rupee - SCR";
+"DEFAULT_CURRENCY_125"             = "Sudanese Pound - SDG";
+"DEFAULT_CURRENCY_126"             = "Saint Helena Pound - SHP";
+"DEFAULT_CURRENCY_127"             = "Sierra Leonean Leone - SLL";
+"DEFAULT_CURRENCY_128"             = "Somali Shilling - SOS";
+"DEFAULT_CURRENCY_129"             = "Surinamese Dollar - SRD";
+"DEFAULT_CURRENCY_130"             = "São Tomé and Príncipe Dobra - STD";
+"DEFAULT_CURRENCY_131"             = "Salvadoran Colón - SVC";
+"DEFAULT_CURRENCY_132"             = "Syrian Pound - SYP";
+"DEFAULT_CURRENCY_133"             = "Swazi Lilangeni - SZL";
+"DEFAULT_CURRENCY_134"             = "Tajikistani Somoni - TJS";
+"DEFAULT_CURRENCY_135"             = "Turkmenistani Manat - TMT";
+"DEFAULT_CURRENCY_136"             = "Tunisian Dinar - TND";
+"DEFAULT_CURRENCY_137"             = "Tongan Paʻanga - TOP";
+"DEFAULT_CURRENCY_138"             = "Turkish Lira - TRY";
+"DEFAULT_CURRENCY_139"             = "Trinidad and Tobago Dollar - TTD";
+"DEFAULT_CURRENCY_140"             = "Tanzanian Shilling - TZS";
+"DEFAULT_CURRENCY_141"             = "Ukrainian Hryvnia - UAH";
+"DEFAULT_CURRENCY_142"             = "Ugandan Shilling - UGX";
+"DEFAULT_CURRENCY_143"             = "Uruguayan Peso - UYU";
+"DEFAULT_CURRENCY_144"             = "Uzbekistan Som - UZS";
+"DEFAULT_CURRENCY_145"             = "Venezuelan Bolívar Fuerte - VEF";
+"DEFAULT_CURRENCY_146"             = "Vietnamese Dong - VND";
+"DEFAULT_CURRENCY_147"             = "Vanuatu Vatu - VUV";
+"DEFAULT_CURRENCY_148"             = "Samoan Tala - WST";
+"DEFAULT_CURRENCY_149"             = "CFA Franc BEAC - XAF";
+"DEFAULT_CURRENCY_150"             = "Silver (troy ounce) - XAG";
+"DEFAULT_CURRENCY_151"             = "Gold (troy ounce) - XAU";
+"DEFAULT_CURRENCY_152"             = "East Caribbean Dollar - XCD";
+"DEFAULT_CURRENCY_153"             = "CFA Franc BCEAO - XOF";
+"DEFAULT_CURRENCY_154"             = "CFP Franc - XPF";
+"DEFAULT_CURRENCY_155"             = "Yemeni Rial - YER";
+"DEFAULT_CURRENCY_156"             = "South African Rand - ZAR";
+"DEFAULT_CURRENCY_157"             = "Zambian Kwacha - ZMW";
+"DEFAULT_CURRENCY_158"             = "Zimbabwean Dollar - ZWL";
 
-"TOGGLE_SWITCH"         = "Toggle Schalter";
-"TOGGLE_SWITCH_TITLE"   = "Toggle Schalter";
 
-"MUL_VALUE_TITLE"       = "Mehrere Werte";
-"MUL_VAL"               = "Beim Start updaten";
-"MUL_VAL_1"             = "Vielleicht";
-"MUL_VAL_2"             = "Ja";
-"MUL_VAL_3"             = "Nein";
+"BITCOIN_DISPLAY"      = "Bitcoin Einheit";
+"BLOCKCHAIN_API_TYPE"      = "Block Explorer API Typ";
 
-"MUL_VAL_NO_TITLE"      = "Ohne Titel";
-"MUL_VAL_NO_TITLE_1"    = "Immer";
-"MUL_VAL_NO_TITLE_2"    = "Nie";
-"MUL_VAL_NO_TITLE_3"    = "Weiß nicht";
-"MUL_VAL_NO_TITLE_NIL"  = "";
+"CHANGE_BLOCKEXPLORER_URL"      = "Wechsel Blockexplorer URL";
 
-"MULTIVALUE_FOOTER"		= "Dies ist ein Footer-Text unter einer MultiValue-Liste.";
+"BLOCKCHAIN_API_TYPE_1"             = "blockchain.info";
+"BLOCKCHAIN_API_TYPE_2"             = "Bitpay's Insight";
 
-"TEXT_FIELD_TITLE"      = "Textfeld";
-"TEXT_FIELD_SIG"        = "Signatur";
 
-"ADVANCED_TITLE"        = "Erweitert";
+"ADVANCED_TITLE"             = "Erweiterte Einstellunge";
 
-"VERSION"               = "Version";
+"BITCOIN_DISPLAY_1"             = "Bitcoin - BTC";
+"BITCOIN_DISPLAY_2"             = "MilliBit - mBTC";
+"BITCOIN_DISPLAY_3"             = "Bits - uBTC";
 
-"APPLICATION_INFO_TITLE"= "Programminformation";
+"ENABLE_PIN_CODE"              = "Aktiviere PIN";
+"ENABLE_BACKUP_WITH_ICLOUD"    = "Backup mit iCloud";
+"ENABLE_BACKUP_WITH_ICLOUD_FOOTER"    = "Sie können iCloud aktivieren, um Ihre gesamte Geldbörse zu sichern, dh Ihre Bitcoins und andere Wallet-Daten. Sie benötigen weiterhin Ihre Backup-Passphrase, um Ihre Brieftasche aus einer iCloud-Sicherung wiederherzustellen, da Ihre Brieftasche zuerst verschlüsselt wird, bevor sie auf iCloud gesichert wird. Bitte beachten Sie, dass jedes iOS-Gerät über eine eigene iCloud-Wallet-Sicherungsdatei verfügt. Das bedeutet, dass Sie eine Brieftasche nicht auf einem anderen Gerät wiederherstellen können, sondern auf dem Gerät, auf dem Sie es gesichert haben. Und es bedeutet auch, dass verschiedene Geräte mit demselben iCloud-Konto über eigene Brieftaschen-Backups verfügen.";
+"SHOW_PASSPHRASE"              = "Zeige Backup Wortfolge";
+"RESTORE_WALLET"              = "Stelle das Wallet wieder her";
 
-"TEXT_FIELD_TITLE2"     = "Weiteres Textfeld";
-"TEXT_FIELD_PWD"        = "Passwort";
+"DISPLAY_LOCAL_CURRENCY"    = "Zeige locale Währung";
+"FEE_AMOUNT_IN_BITCOINS"              = "Gebührenbetrag in Bitcoins";
 
-"TOGGLE_SWITCH2"        = "Boolscher Schalter";
-"TOGGLE_SWITCH_TITLE2"  = "Weiterer Toggle Schalter";
+"ENABLE_DYNAMIC_FEE"              = "Aktiviere dynamische Gebühr";
+"CONFIRMATION_TIME"              = "Bestätigungszeit";
+"DYNAMIC_FEE_OPTION_1"              = "So schnell wie möglich";
+"DYNAMIC_FEE_OPTION_2"              = "Durchschnittlich 30 Minuten";
+"DYNAMIC_FEE_OPTION_3"              = "Durchschnittlich 60 Minuten";
 
-"SLIDER_TITLE"          = "Slider mit Icons";
+"ENABLE_COLD_WALLET_FOOTER"              = "Das aktivieren der offline Brieftasche erhöht die Sicherheit, erfordert jedoch auch zwei Geräte. Eines, dass täglich genutzte, hat eine Verbindung zum Internet. Das andere nicht, wodurch es vor Einflüssen von außen geschützt ist.";
+"ENABLE_COLD_WALLET"              = "Aktiviere das Offline Brieftasche";
 
-"Complete List"         = "Komplette Liste";
+"ENABLE_ADVANCE_MODE_FOOTER"              = "Der fortgeschrittenen Modus ermögliche den Import von privaten Schlüsseln und Adressen. Bitte beachte, dass die Wortfolge nicht den privaten Schlüssel wiederherstellen kann. Diesen solltest du getrennt sichern. Alle Features findest du wenn du den Modus aktivierst und dann zu Hilfe wechselst.";
+"ENABLE_ADVANCE_MODE"              = "Aktiviere den fortgeschrittenen Modus";
 
-"AUTO_CONNECT"			= "Automatisch Verbinden";
 
-"EMPTY"                 = "";
+"SET_FIXED_TRANSACTION_FEE"             = "Bestimme eine feste Gebühr";
+"CHANGE_PIN_CODE"                 = "PIN ändern";
+"EMPTY"                           = "";
+"VERSION"                         = "Version";
+"ABOUT_TITLE"                     = "Über";
 
-"ABOUT_TITLE"			= "Über";
+"ENABLE_SOUND_NOTIFICATION"             = "Soundbenachrichtigung";
+
+"EMAIL_SUPPORT"             = "Email Unterstützung";
+
+"ENABLE_STEALTH_ADDRESS_DEFAULT_FOOTER" = "Das aktivieren der wiederverwendbaren Adressen zeigt alle wiederverwendbaren Adressen auf dem zugehörigen Tap ganz vorne an.";
+"ENABLE_STEALTH_ADDRESS_DEFAULT" = "Standart Adresse";
+
+
+"ENABLE_CAN_RESTORE_DELETED_APP_FOOTER" = "Mit dieser Funktion können Sie Ihre native ArcBit-Wallet wiederherstellen, wenn Sie diese App löschen. Ihre Backup-Passphrase wird in Ihrem Schlüsselbund gespeichert. Wenn Sie diese Funktion aktivieren, kann eine neu installierte App sie lesen. Diese Funktion ermöglicht keine Wiederherstellung von Brieftaschen oder Adressen, die Sie in andere Konten importiert haben.";
+"ENABLE_CAN_RESTORE_DELETED_APP" = "Wiederherstellbar";
+
+"ARCBIT_CONTRIBUTORS_LIST"    = "ArcBit Beitragsliste";
+"CONTRIBUTORS_LIST"    = "Liste der Mitwirkenden";
+"CONTRIBUTOR_1"    = "Mikhail Barinov";
+"CONTRIBUTOR_2"    = "Tomáš Horváth";
+"CONTRIBUTOR_3"    = "David Johnson";
+"CONTRIBUTOR_4"    = "汉服骑射";
+
+
